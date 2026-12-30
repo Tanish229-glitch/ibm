@@ -3,7 +3,8 @@
 
 
 ## Problem Statement
-Yahan 2-3 lines mein likho ki tumhara project kya problem solve karta hai.
-
+It will help you to assist for the nutrition diet 
+It will also help to provide information regarding any health issue 
 ## IBM Cloud Agent
 wastonx Orchestrate (Agent)
+
